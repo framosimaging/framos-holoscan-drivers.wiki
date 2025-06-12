@@ -100,8 +100,8 @@ This guide provides Nvidia Jetson AGX Orin developer kit flashing and setup step
 11. Clone the source code of the Framos Holoscan Sensor Bridge container
     ```
     cd ~
-    git clone https://github.com/framosimaging/framos-holoscan-drivers
-    cd ~/holoscan-sensor-bridge
+    git clone https://github.com/framosimaging/framos-holoscan-drivers.git
+    cd ~/framos-holoscan-drivers
     ```
        - Checkout to correct "framos-holoscan-drivers branch" for desired Holoscan Sensor Bridge version.
             - **Example:** For Holoscan Sensor Bridge v2.0.0 on Jetpack version JP6.0 release 2 checkout to framos-holoscan-drivers branch framos-holoscan-2.0.0
