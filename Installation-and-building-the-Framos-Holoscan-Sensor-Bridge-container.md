@@ -88,14 +88,9 @@ This guide provides Nvidia Jetson AGX Orin developer kit flashing and setup step
       - Create an API key for your account: https://ngc.nvidia.com/setup/api-key
       - Use your API key to log in to nvcr.io:
       ```
-      $ docker login nvcr.io
+      docker login nvcr.io
       Username: $oauthtoken
       Password: <Your token key to NGC>
-      WARNING! Your password will be stored unencrypted in /home/<user>/.docker/config.json.
-      Configure a credential helper to remove this warning. See
-      https://docs.docker.com/engine/reference/commandline/login/#credentials-store
-      
-      Login Succeeded
       ```
 11. Clone the source code of the Framos Holoscan Sensor Bridge container
     ```
